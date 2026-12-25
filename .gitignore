@@ -1,0 +1,10 @@
+# Local trained model weights (too large for Git)
+saved_summary_model/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS metadata
+.DS_Store
+
